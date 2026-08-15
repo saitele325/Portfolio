@@ -1,0 +1,74 @@
+#about {
+  background-color: #000000;
+}
+
+#about .sb {
+  background: linear-gradient(180deg, #000000 0%, #080808 100%);
+}
+
+#about .sb::after {
+  background: radial-gradient(ellipse 80% 55% at 50% 0%, rgba(255, 255, 255, 0.05), transparent 55%);
+}
+
+#education {
+  background-color: #050505;
+}
+
+#education .sb {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+#education .sb::before {
+  background: radial-gradient(ellipse 55% 35% at 50% 0%, rgba(255, 255, 255, 0.07), transparent 60%);
+}
+
+#education .sb::after {
+  left: 50%;
+  right: auto;
+  width: 1px;
+  transform: translateX(-50%);
+  background: linear-gradient(to bottom, transparent, rgba(255, 255, 255, 0.08) 15%, rgba(255, 255, 255, 0.08) 85%, transparent);
+}
+
+.tl::before {
+  content: "";
+  position: absolute;
+  left: 1rem;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: linear-gradient(to bottom, transparent, rgba(255, 255, 255, 0.2) 8%, rgba(255, 255, 255, 0.2) 92%, transparent);
+}
+
+.tld {
+  box-shadow: 0 0 0 5px rgba(5, 5, 5, 0.9) !important;
+}
+
+@media (min-width: 768px) {
+  .tl::before {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .tli {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 4rem;
+    padding-left: 0 !important;
+  }
+
+  .tlc {
+    grid-column: 1;
+  }
+
+  .tli:nth-child(odd) .tlc {
+    justify-self: end;
+  }
+
+  .tli:nth-child(even) .tlc {
+    grid-column: 2;
+  }
+}

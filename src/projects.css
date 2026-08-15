@@ -1,0 +1,14 @@
+#projects {
+  background-color: #0a0a0a;
+}
+
+#projects .sb {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 50px 50px;
+}
+
+#projects .sb::after {
+  background: radial-gradient(ellipse 70% 50% at 88% 90%, rgba(97, 175, 239, 0.06), transparent 60%);
+}

@@ -1,0 +1,19 @@
+#skills {
+  background-color: #070707;
+}
+
+#skills .sb {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.14) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+#skills .sb::before {
+  background: linear-gradient(to bottom, #000000 0%, rgba(0, 0, 0, 0) 16%);
+}
+
+#skills .sb::after {
+  background: linear-gradient(to top, #000000 0%, rgba(0, 0, 0, 0) 16%);
+}
+h1.p-head{
+  font-size: 50px;
+}

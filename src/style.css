@@ -1,0 +1,134 @@
+:root {
+  --mono-bg: #000000;
+  --mono-card: #0a0a0a;
+  --mono-panel: #171717;
+  --mono-border: #262626;
+  --mono-border-hover: #525252;
+  --mono-text-head: #ffffff;
+  --mono-text-body: #a3a3a3;
+}
+
+body {
+  background-color: var(--mono-bg);
+  color: var(--mono-text-body);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+*, *::before, *::after {
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+.pc, .si, .ctc {
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.pc:hover, .si:hover {
+  border-color: #525252 !important;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #404040;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #737373;
+}
+
+.tc {
+  animation: blink 1s infinite;
+  color: #ffffff;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.ct.active {
+  background-color: #0a0a0a !important;
+  color: #ffffff !important;
+  border-top: 2px solid #ffffff !important;
+}
+
+.fp.active {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  border-color: #ffffff !important;
+}
+
+.ru, .rl, .rr {
+  opacity: 0;
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ru {
+  transform: translateY(25px);
+}
+
+.rl {
+  transform: translateX(-25px);
+}
+
+.rr {
+  transform: translateX(25px);
+}
+
+.ru.rv, .rl.rv, .rr.rv {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+.sb {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.sb,
+.sb *,
+.sb *::before,
+.sb *::after {
+  pointer-events: none;
+}
+
+.sbs {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.sb::before,
+.sb::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+footer {
+  background-color: #000000;
+}
+
+footer .sb {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 4rem 4rem;
+}
+
+footer .sb::after {
+  background: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.9) 70%);
+}

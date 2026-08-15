@@ -1,0 +1,11 @@
+#certs {
+  background-color: #151515;
+}
+
+#certs .cc {
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+#certs .cc:hover {
+  border-color: #525252 !important;
+}

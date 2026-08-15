@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About Sai Tele — AI/ML Student & Python Developer at RSM Polytechnic, Nashik. My background, highlights, and academic journey.">
+    <meta name="keywords" content="Sai Tele, About, AI, Machine Learning, Python Developer, Education, Portfolio">
+    <meta name="author" content="Sai Tele">
+
+    <meta property="og:title" content="About — Sai Tele Portfolio">
+    <meta property="og:description" content="My background, key highlights, and academic journey at RSM Polytechnic.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://saitele325.github.io/portfolio/about.html">
+
+    <title>About | Sai Tele Portfolio</title>
+
+    <link rel="icon" href="assests/Favicon.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              mono: {
+                bg: '#000000',
+                card: '#0a0a0a',
+                panel: '#171717',
+                border: '#262626',
+                borderHover: '#525252',
+                textHead: '#ffffff',
+                textBody: '#a3a3a3',
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              display: ['Space Grotesk', 'sans-serif'],
+              mono: ['Fira Code', 'monospace'],
+            }
+          }
+        }
+      }
+    </script>
+
+    <link rel="stylesheet" href="src/style.css">
+    <link rel="stylesheet" href="src/about.css">
+</head>
+
+<body class="bg-black text-neutral-400 font-sans antialiased selection:bg-white selection:text-black min-h-screen flex flex-col">
+    <div id="sp" class="fixed top-0 left-0 h-[2px] bg-white z-50 transition-all duration-150"></div>
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-40 bg-black/90 backdrop-blur-md border-b border-neutral-800 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+
+            <a href="index.html" class="flex items-center gap-3 group shrink-0">
+                <div class="w-9 h-9 rounded-lg bg-neutral-900 border border-neutral-800 flex items-center justify-center text-white font-mono font-bold text-sm group-hover:border-neutral-500 transition-all">
+                    &lt;/&gt;
+                </div>
+                <div class="flex flex-col">
+                    <span class="text-white font-display font-bold text-lg tracking-tight leading-none">Sai Tele</span>
+                    <span class="text-[10px] text-neutral-500 font-mono tracking-wider uppercase mt-0.5">AI & ML DEV</span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-1 bg-neutral-900/80 border border-neutral-800 rounded-full px-3 py-1.5">
+                <a href="index.html" class="nl text-xs font-medium text-neutral-300 hover:text-white hover:bg-neutral-800 px-3 py-1.5 rounded-full transition-all">Home</a>
+                <a href="about.html" class="nl text-xs font-medium text-neutral-300 hover:text-white hover:bg-neutral-800 px-3 py-1.5 rounded-full transition-all">About</a>
+                <a href="skills.html" class="nl text-xs font-medium text-neutral-300 hover:text-white hover:bg-neutral-800 px-3 py-1.5 rounded-full transition-all">Skills</a>
+                <a href="projects.html" class="nl text-xs font-medium text-neutral-300 hover:text-white hover:bg-neutral-800 px-3 py-1.5 rounded-full transition-all">Projects</a>
+                <a href="certificates.html" class="nl text-xs font-medium text-neutral-300 hover:text-white hover:bg-neutral-800 px-3 py-1.5 rounded-full transition-all">Certificates</a>
+                <a href="resume.html" class="nl text-xs font-medium text-neutral-300 hover:text-white hover:bg-neutral-800 px-3 py-1.5 rounded-full transition-all">Resume</a>
+                <a href="index.html#contact" class="nl text-xs font-medium text-neutral-300 hover:text-white hover:bg-neutral-800 px-3 py-1.5 rounded-full transition-all">Contact</a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                <div class="relative hidden sm:block w-44 lg:w-56">
+                    <input type="text" id="nsi" placeholder="Search projects..."
+                           class="w-full bg-neutral-900 border border-neutral-800 rounded-lg text-xs text-white placeholder-neutral-500 pl-8 pr-3 py-2 focus:outline-none focus:border-neutral-500 transition-all">
+                    <svg class="w-3.5 h-3.5 text-neutral-500 absolute left-2.5 top-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                    </svg>
+                </div>
+
+                <button id="hamburger" aria-label="Open Mobile Menu" class="md:hidden p-2 rounded-lg border border-neutral-800 bg-neutral-900 text-neutral-300 hover:text-white">
+                    <svg class="w-5 h-5 ho" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                    <svg class="w-5 h-5 hc hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div id="mm" class="md:hidden hidden border-b border-neutral-800 bg-black/95 px-4 pt-3 pb-6 space-y-3">
+            <div class="relative w-full">
+                <input type="text" id="msi" placeholder="Search projects or skills..."
+                       class="w-full bg-neutral-900 border border-neutral-800 rounded-lg text-xs text-white placeholder-neutral-500 pl-8 pr-3 py-2.5 focus:outline-none focus:border-neutral-500">
+                <svg class="w-4 h-4 text-neutral-500 absolute left-2.5 top-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                </svg>
+            </div>
+            <div class="grid grid-cols-2 gap-2 pt-2">
+                <a href="index.html" class="nml text-xs font-medium text-neutral-300 hover:text-white hover:bg-neutral-900 px-3 py-2 rounded-lg border border-neutral-800 text-center">Home</a>
+                <a href="about.html" class="nml text-xs font-medium text-neutral-300 hover:text-white hover:bg-neutral-900 px-3 py-2 rounded-lg border border-neutral-800 text-center">About</a>
+                <a href="skills.html" class="nml text-xs font-medium text-neutral-300 hover:text-white hover:bg-neutral-900 px-3 py-2 rounded-lg border border-neutral-800 text-center">Skills</a>
+                <a href="projects.html" class="nml text-xs font-medium text-neutral-300 hover:text-white hover:bg-neutral-900 px-3 py-2 rounded-lg border border-neutral-800 text-center">Projects</a>
+                <a href="certificates.html" class="nml text-xs font-medium text-neutral-300 hover:text-white hover:bg-neutral-900 px-3 py-2 rounded-lg border border-neutral-800 text-center">Certificates</a>
+                <a href="resume.html" class="nml text-xs font-medium text-neutral-300 hover:text-white hover:bg-neutral-900 px-3 py-2 rounded-lg border border-neutral-800 text-center">Resume</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow pt-16">
+
+        <section id="about" class="relative isolate py-20 border-b border-neutral-800 overflow-hidden bg-black">
+
+            <div class="sb" aria-hidden="true">
+                <svg class="sbs" viewBox="0 0 1440 800" fill="none" preserveAspectRatio="xMidYMid slice" focusable="false" aria-hidden="true">
+                    <g stroke="#61afef" stroke-opacity="0.16">
+                        <path d="M-40 130 C 240 70, 480 210, 720 130 S 1200 50, 1480 150" stroke-dasharray="6 12"/>
+                        <path d="M-40 330 C 260 390, 520 250, 760 350 S 1160 470, 1480 310" stroke-dasharray="6 12"/>
+                        <path d="M-40 580 C 300 640, 600 500, 860 580 S 1220 720, 1480 580" stroke-dasharray="6 12"/>
+                    </g>
+                    <g fill="#ffffff" fill-opacity="0.22">
+                        <circle cx="180" cy="160" r="5"/>
+                        <circle cx="520" cy="210" r="5"/>
+                        <circle cx="900" cy="140" r="5"/>
+                        <circle cx="1260" cy="200" r="5"/>
+                        <circle cx="360" cy="370" r="6"/>
+                        <circle cx="760" cy="310" r="6"/>
+                        <circle cx="1100" cy="430" r="6"/>
+                        <circle cx="240" cy="590" r="5"/>
+                        <circle cx="640" cy="550" r="5"/>
+                        <circle cx="1020" cy="610" r="5"/>
+                        <circle cx="1320" cy="530" r="5"/>
+                    </g>
+                    <g stroke="#c678dd" stroke-opacity="0.14">
+                        <line x1="180" y1="160" x2="360" y2="370"/>
+                        <line x1="520" y1="210" x2="360" y2="370"/>
+                        <line x1="520" y1="210" x2="760" y2="310"/>
+                        <line x1="900" y1="140" x2="760" y2="310"/>
+                        <line x1="1260" y1="200" x2="1100" y2="430"/>
+                        <line x1="760" y1="310" x2="640" y2="550"/>
+                        <line x1="360" y1="370" x2="240" y2="590"/>
+                        <line x1="1100" y1="430" x2="1020" y2="610"/>
+                        <line x1="1100" y1="430" x2="1320" y2="530"/>
+                    </g>
+                    <circle cx="760" cy="310" r="18" stroke="#61afef" stroke-opacity="0.4"/>
+                    <circle cx="760" cy="310" r="3" fill="#61afef" fill-opacity="0.6"/>
+                </svg>
+            </div>
+
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+              <span class="text-xs font-mono uppercase tracking-widest text-neutral-400 border border-neutral-800 bg-neutral-900 px-3 py-1 rounded-full">ABOUT ME</span>
+              <h2 class="text-3xl sm:text-4xl font-extrabold text-white font-display">
+                Bridging Artificial Intelligence &amp; Modern Development
+              </h2>
+              <p class="text-neutral-400 text-sm sm:text-base">
+                Currently pursuing a Diploma in Artificial Intelligence and Machine Learning at RSM Polytechnic, Nashik.
+              </p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-[1fr_1.3fr] gap-10 items-center">
+              <div class="border border-neutral-800 bg-[#0a0a0a] rounded-2xl p-8 space-y-6 flex flex-col justify-between">
+                <div class="space-y-4">
+                  <h3 class="text-xl font-bold text-white font-display flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-white"></span>
+                    My Background
+                  </h3>
+                  <p class="text-neutral-400 text-sm leading-relaxed">
+                    I am an enthusiastic developer dedicated to constructing robust software applications and investigating machine learning architectures. My journey focuses on writing high-performance Python scripts, building clean web applications, and constantly updating my technical toolkit.
+                  </p>
+                  <p class="text-neutral-400 text-sm leading-relaxed">
+                    With hands-on coursework and practical certifications in Data Structures, DBMS, and Web Technologies, I aim to create real-world technological solutions that deliver tangible impact.
+                  </p>
+                </div>
+                <div class="pt-4 border-t border-neutral-800 grid grid-cols-2 gap-4">
+                  <div>
+                    <span class="text-xs text-neutral-500 block">EDUCATION</span>
+                    <span class="text-sm font-semibold text-white">Diploma in AI/ML</span>
+                  </div>
+                  <div>
+                    <span class="text-xs text-neutral-500 block">INSTITUTION</span>
+                    <span class="text-sm font-semibold text-white">RSM Polytechnic</span>
+                  </div>
+                </div>
+              </div>
+              <div class="sd">
+                <div class="sc">
+                  <div>
+                    <span class="sx">01</span>
+                    <div class="st"></div>
+                  </div>
+                  <div class="space-y-2">
+                    <h4 class="text-white font-semibold text-sm">Python &amp; Algorithms</h4>
+                    <p class="text-neutral-400 text-xs leading-relaxed">Proficient in object-oriented programming, data structures, and script automation.</p>
+                  </div>
+                </div>
+
+                <div class="sc">
+                  <div>
+                    <span class="sx">02</span>
+                    <div class="st"></div>
+                  </div>
+                  <div class="space-y-2">
+                    <h4 class="text-white font-semibold text-sm">Machine Learning</h4>
+                    <p class="text-neutral-400 text-xs leading-relaxed">Studying neural networks, data preprocessing, and model evaluation techniques.</p>
+                  </div>
+                </div>
+
+                <div class="sc">
+                  <div>
+                    <span class="sx">03</span>
+                    <div class="st"></div>
+                  </div>
+                  <div class="space-y-2">
+                    <h4 class="text-white font-semibold text-sm">Web Development</h4>
+                    <p class="text-neutral-400 text-xs leading-relaxed">Building clean, responsive, high-contrast user interfaces with modern HTML, CSS, and JS.</p>
+                  </div>
+                </div>
+
+                <div class="sc">
+                  <div>
+                    <span class="sx">04</span>
+                    <div class="st"></div>
+                  </div>
+                  <div class="space-y-2">
+                    <h4 class="text-white font-semibold text-sm">Database &amp; SQL</h4>
+                    <p class="text-neutral-400 text-xs leading-relaxed">Certified in Database Management Systems and relational data queries.</p>
+                  </div>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+        </section>
+
+        <section id="education" class="relative isolate py-20 border-b border-neutral-800 overflow-hidden bg-[#050505]">
+
+            <div class="sb" aria-hidden="true"></div>
+
+            <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <div class="text-center max-w-3xl mx-auto space-y-4 mb-16 ru">
+                    <span class="text-xs font-mono uppercase tracking-widest text-neutral-400 border border-neutral-800 bg-neutral-900 px-3 py-1 rounded-full">ACADEMIC JOURNEY</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white font-display">
+                        Education & Experience
+                    </h2>
+                    <p class="text-neutral-400 text-sm sm:text-base">
+                        Milestones from my academic coursework and hands-on certification journey.
+                    </p>
+                </div>
+
+                <ol class="tl relative">
+                    <li class="tli relative mb-12 pl-12 md:pl-0">
+                        <span class="tld absolute left-4 md:left-1/2 top-5 md:top-1/2 -translate-x-1/2 md:-translate-y-1/2 w-3 h-3 rounded-full bg-white z-10" aria-hidden="true"></span>
+                        <div class="tlc border border-neutral-800 bg-[#0a0a0a]/85 rounded-2xl p-6 hover:border-neutral-600 transition-all">
+                            <span class="inline-block px-2 py-0.5 rounded-md bg-neutral-900 border border-neutral-800 text-[10px] font-mono text-neutral-400 mb-3">2024 — PRESENT</span>
+                            <h3 class="text-white font-bold text-base font-display mb-1">Diploma in AI &amp; Machine Learning</h3>
+                            <p class="text-xs text-neutral-500 font-mono mb-3">RSM POLYTECHNIC · NASHIK</p>
+                            <p class="text-neutral-400 text-xs leading-relaxed">Ongoing coursework in object-oriented programming, data structures, SQL, and applied machine-learning fundamentals.</p>
+                        </div>
+                    </li>
+
+                    <li class="tli relative mb-12 pl-12 md:pl-0">
+                        <span class="tld absolute left-4 md:left-1/2 top-5 md:top-1/2 -translate-x-1/2 md:-translate-y-1/2 w-3 h-3 rounded-full bg-white z-10" aria-hidden="true"></span>
+                        <div class="tlc border border-neutral-800 bg-[#0a0a0a]/85 rounded-2xl p-6 hover:border-neutral-600 transition-all">
+                            <span class="inline-block px-2 py-0.5 rounded-md bg-neutral-900 border border-neutral-800 text-[10px] font-mono text-neutral-400 mb-3">2025 · CERTIFIED</span>
+                            <h3 class="text-white font-bold text-base font-display mb-1">Database Management Systems</h3>
+                            <p class="text-xs text-neutral-500 font-mono mb-3">INFOSYS SPRINGBOARD</p>
+                            <p class="text-neutral-400 text-xs leading-relaxed">Professional certification covering SQL queries, relational schema design, and database normalization.</p>
+                        </div>
+                    </li>
+
+                    <li class="tli relative mb-12 pl-12 md:pl-0">
+                        <span class="tld absolute left-4 md:left-1/2 top-5 md:top-1/2 -translate-x-1/2 md:-translate-y-1/2 w-3 h-3 rounded-full bg-white z-10" aria-hidden="true"></span>
+                        <div class="tlc border border-neutral-800 bg-[#0a0a0a]/85 rounded-2xl p-6 hover:border-neutral-600 transition-all">
+                            <span class="inline-block px-2 py-0.5 rounded-md bg-neutral-900 border border-neutral-800 text-[10px] font-mono text-neutral-400 mb-3">2025 · CERTIFIED</span>
+                            <h3 class="text-white font-bold text-base font-display mb-1">Claude &amp; Prompt Engineering</h3>
+                            <p class="text-xs text-neutral-500 font-mono mb-3">ANTHROPIC</p>
+                            <p class="text-neutral-400 text-xs leading-relaxed">Hands-on training in prompt optimization, system instructions, and LLM output evaluation.</p>
+                        </div>
+                    </li>
+
+                    <li class="tli relative mb-12 pl-12 md:pl-0">
+                        <span class="tld absolute left-4 md:left-1/2 top-5 md:top-1/2 -translate-x-1/2 md:-translate-y-1/2 w-3 h-3 rounded-full bg-white z-10" aria-hidden="true"></span>
+                        <div class="tlc border border-neutral-800 bg-[#0a0a0a]/85 rounded-2xl p-6 hover:border-neutral-600 transition-all">
+                            <span class="inline-block px-2 py-0.5 rounded-md bg-neutral-900 border border-neutral-800 text-[10px] font-mono text-neutral-400 mb-3">2026 · IN PROGRESS</span>
+                            <h3 class="text-white font-bold text-base font-display mb-1">Deep Learning &amp; PyTorch</h3>
+                            <p class="text-xs text-neutral-500 font-mono mb-3">RSM POLYTECHNIC · NASHIK</p>
+                            <p class="text-neutral-400 text-xs leading-relaxed">Currently pursuing advanced neural-network construction, computer-vision models, and tensor operations.</p>
+                        </div>
+                    </li>
+                </ol>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="relative isolate bg-black border-t border-neutral-800 text-xs py-12 overflow-hidden">
+        <div class="sb" aria-hidden="true"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="space-y-3">
+                    <div class="flex items-center gap-2">
+                        <div class="w-7 h-7 rounded-md bg-neutral-900 border border-neutral-800 flex items-center justify-center text-white font-mono text-xs font-bold">
+                            &lt;/&gt;
+                        </div>
+                        <span class="text-white font-bold text-base font-display">Sai Tele</span>
+                    </div>
+                    <p class="text-neutral-500 text-xs leading-relaxed">
+                        AI & Machine Learning student crafting high-performance code, intelligent software, and modern web applications.
+                    </p>
+                </div>
+
+                <div class="space-y-3">
+                    <h4 class="text-white font-bold font-display uppercase tracking-wider text-xs">Quick Links</h4>
+                    <ul class="space-y-2 text-neutral-400">
+                        <li><a href="index.html" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="about.html" class="hover:text-white transition-colors">About Story</a></li>
+                        <li><a href="skills.html" class="hover:text-white transition-colors">Skills & Arsenal</a></li>
+                        <li><a href="projects.html" class="hover:text-white transition-colors">Projects Grid</a></li>
+                    </ul>
+                </div>
+
+                <div class="space-y-3">
+                    <h4 class="text-white font-bold font-display uppercase tracking-wider text-xs">Credentials</h4>
+                    <ul class="space-y-2 text-neutral-400">
+                        <li><a href="dte.pdf" target="_blank" class="hover:text-white transition-colors">DTE Diploma</a></li>
+                        <li><a href="infosysDBMS.pdf" target="_blank" class="hover:text-white transition-colors">Infosys DBMS</a></li>
+                        <li><a href="claude.pdf" target="_blank" class="hover:text-white transition-colors">Anthropic Claude</a></li>
+                        <li><a href="Professional_Resume_Template.pdf" target="_blank" class="hover:text-white transition-colors">Formal Resume</a></li>
+                    </ul>
+                </div>
+
+                <div class="space-y-3">
+                    <h4 class="text-white font-bold font-display uppercase tracking-wider text-xs">Social Connections</h4>
+                    <ul class="space-y-2 text-neutral-400">
+                        <li><a href="https://github.com/saitele325" target="_blank" class="hover:text-white transition-colors">GitHub Repository</a></li>
+                        <li><a href="https://linkedin.com/in/sai-tele-364239339" target="_blank" class="hover:text-white transition-colors">LinkedIn Network</a></li>
+                        <li><a href="https://instagram.com/sai.tele.325" target="_blank" class="hover:text-white transition-colors">Instagram Profile</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-6 border-t border-neutral-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-neutral-500 text-[11px] font-mono">
+                <div>
+                    © <span id="cy">2026</span> Sai Tele. Built with a Monochrome Aesthetic.
+                </div>
+                <a href="#" class="text-neutral-400 hover:text-white transition-colors flex items-center gap-1">
+                    <span>Back to Top</span>
+                    <span>↑</span>
+                </a>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="src/app.js"></script>
+    <script src="src/navbar.js"></script>
+    <script src="src/scroll.js"></script>
+</body>
+</html>
+
