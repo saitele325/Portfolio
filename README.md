@@ -1,8 +1,8 @@
-# ⚡ Sai Tele — Developer Portfolio
+#  Sai Tele — Developer Portfolio
 
 A fast, responsive, dark monochrome portfolio website for **Sai Tele**, an AI/ML student and Python developer. Built with a multi-page layout using HTML, Tailwind CSS, custom CSS, and vanilla JavaScript — no frameworks, no build step.
 
-🔗 **Live Demo:** https://saitele325.github.io/portfolio/
+🔗 **Live Demo:** https://saitele325.github.io/Portfolio/
 
 ---
 
